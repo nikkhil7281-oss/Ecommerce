@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Lumina 4K USB-C Desk Monitor">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eaedf2"/>
+      <stop offset="100%" stop-color="#d5dbe5"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2738"/>
+      <stop offset="55%" stop-color="#354e6b"/>
+      <stop offset="100%" stop-color="#c2593f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg3)"/>
+  <ellipse cx="300" cy="410" rx="115" ry="14" fill="#000" opacity="0.12"/>
+  <rect x="282" y="310" width="36" height="84" rx="4" fill="#8f959e"/>
+  <rect x="215" y="390" width="170" height="14" rx="7" fill="#777d87"/>
+  <rect x="115" y="96" width="370" height="232" rx="12" fill="#1b1d21"/>
+  <rect x="126" y="107" width="348" height="205" rx="6" fill="url(#scr)"/>
+  <circle cx="385" cy="170" r="46" fill="#f5e6d3" opacity="0.22"/>
+  <path d="M126 270 Q235 210 340 255 T474 235 L474 312 L126 312 Z" fill="#141923" opacity="0.45"/>
+</svg>

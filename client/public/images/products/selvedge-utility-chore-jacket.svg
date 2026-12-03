@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Selvedge Utility Chore Jacket">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efeae2"/>
+      <stop offset="100%" stop-color="#ddd4c5"/>
+    </linearGradient>
+    <linearGradient id="chore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c4460"/>
+      <stop offset="100%" stop-color="#1d2f45"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg5)"/>
+  <ellipse cx="300" cy="408" rx="140" ry="16" fill="#000" opacity="0.1"/>
+  <path d="M235 90 L365 90 L465 142 L488 292 L434 300 L408 195 L408 390 L192 390 L192 195 L166 300 L112 292 L135 142 Z" fill="url(#chore)"/>
+  <path d="M235 90 L272 135 L300 105 L328 135 L365 90" fill="#18273a"/>
+  <line x1="300" y1="105" x2="300" y2="390" stroke="#152233" stroke-width="3"/>
+  <rect x="212" y="180" width="54" height="62" rx="4" fill="#233852" stroke="#425d7d" stroke-width="2"/>
+  <rect x="212" y="280" width="66" height="72" rx="4" fill="#233852" stroke="#425d7d" stroke-width="2"/>
+  <rect x="322" y="280" width="66" height="72" rx="4" fill="#233852" stroke="#425d7d" stroke-width="2"/>
+  <circle cx="300" cy="148" r="5" fill="#c2a378"/><circle cx="300" cy="202" r="5" fill="#c2a378"/>
+  <circle cx="300" cy="256" r="5" fill="#c2a378"/><circle cx="300" cy="310" r="5" fill="#c2a378"/>
+</svg>

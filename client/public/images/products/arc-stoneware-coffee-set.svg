@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Arc Stoneware Coffee Set">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2ede4"/>
+      <stop offset="100%" stop-color="#e1d8c8"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8d1c5"/>
+      <stop offset="100%" stop-color="#b9ae9c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg8)"/>
+  <ellipse cx="220" cy="392" rx="95" ry="14" fill="#000" opacity="0.1"/>
+  <ellipse cx="395" cy="396" rx="100" ry="14" fill="#000" opacity="0.1"/>
+  <!-- Carafe -->
+  <path d="M168 386 L152 246 C150 220, 175 190, 178 164 L262 164 C265 190, 290 220, 288 246 L272 386 Z" fill="url(#stone)"/>
+  <path d="M276 205 C312 205, 314 290, 278 296" fill="none" stroke="#b9ae9c" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="220" cy="164" rx="42" ry="8" fill="#8f8371"/>
+  <!-- Two Tumblers -->
+  <path d="M332 388 L322 288 L398 288 L388 388 Z" fill="url(#stone)"/>
+  <ellipse cx="360" cy="288" rx="38" ry="7" fill="#9f9483"/>
+  <path d="M412 388 L402 288 L478 288 L468 388 Z" fill="url(#stone)"/>
+  <ellipse cx="440" cy="288" rx="38" ry="7" fill="#9f9483"/>
+</svg>

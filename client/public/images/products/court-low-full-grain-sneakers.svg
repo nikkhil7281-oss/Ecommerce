@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Court Low Full-Grain Sneakers">
+  <defs>
+    <linearGradient id="bg12" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2efe9"/>
+      <stop offset="100%" stop-color="#e3ddd2"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ebe6dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg12)"/>
+  <ellipse cx="300" cy="368" rx="188" ry="18" fill="#000" opacity="0.1"/>
+  <path d="M118 296 L124 214 L182 214 L232 174 L268 192 C320 220, 385 250, 456 264 C484 270, 492 292, 484 312 L118 312 Z" fill="url(#leather)"/>
+  <path d="M124 214 L152 214 L158 258 L121 258 Z" fill="#c2593f"/>
+  <path d="M114 310 L488 310 C492 336, 474 352, 444 352 L134 352 C112 352, 110 332, 114 310 Z" fill="#dfd7c8"/>
+  <line x1="252" y1="196" x2="284" y2="214" stroke="#b9b0a0" stroke-width="5" stroke-linecap="round"/>
+  <line x1="274" y1="210" x2="306" y2="228" stroke="#b9b0a0" stroke-width="5" stroke-linecap="round"/>
+  <line x1="296" y1="224" x2="328" y2="242" stroke="#b9b0a0" stroke-width="5" stroke-linecap="round"/>
+</svg>

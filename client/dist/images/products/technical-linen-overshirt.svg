@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Technical Linen Overshirt">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3efe8"/>
+      <stop offset="100%" stop-color="#e5ddd0"/>
+    </linearGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9b79c"/>
+      <stop offset="100%" stop-color="#b39e80"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg6)"/>
+  <ellipse cx="300" cy="405" rx="135" ry="15" fill="#000" opacity="0.08"/>
+  <path d="M242 94 L358 94 L452 142 L476 286 L425 294 L400 192 L400 385 L200 385 L200 192 L175 294 L124 286 L148 142 Z" fill="url(#linen)"/>
+  <path d="M242 94 L278 134 L300 108 L322 134 L358 94" fill="#9c876a"/>
+  <line x1="300" y1="108" x2="300" y2="385" stroke="#8e795c" stroke-width="2.5"/>
+  <rect x="218" y="182" width="56" height="60" rx="3" fill="#beaa8d" stroke="#998467" stroke-width="1.8"/>
+  <rect x="326" y="182" width="56" height="60" rx="3" fill="#beaa8d" stroke="#998467" stroke-width="1.8"/>
+  <circle cx="300" cy="146" r="4" fill="#f7f5f0"/><circle cx="300" cy="198" r="4" fill="#f7f5f0"/>
+  <circle cx="300" cy="250" r="4" fill="#f7f5f0"/><circle cx="300" cy="302" r="4" fill="#f7f5f0"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Stride Knit Trail Runners">
+  <defs>
+    <linearGradient id="bg11" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebe8e2"/>
+      <stop offset="100%" stop-color="#dad4c8"/>
+    </linearGradient>
+    <linearGradient id="shoe1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c4f44"/>
+      <stop offset="100%" stop-color="#25322b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg11)"/>
+  <ellipse cx="300" cy="368" rx="190" ry="18" fill="#000" opacity="0.1"/>
+  <path d="M115 288 C118 232, 165 215, 208 205 L242 162 L278 188 C328 212, 385 245, 458 260 C486 266, 496 290, 488 312 L118 312 Z" fill="url(#shoe1)"/>
+  <path d="M112 310 L492 310 C496 332, 476 348, 444 348 L128 348 C108 348, 106 328, 112 310 Z" fill="#f3efe8"/>
+  <path d="M122 346 L468 346 L462 358 L130 358 Z" fill="#c2593f"/>
+  <line x1="262" y1="194" x2="294" y2="212" stroke="#f3efe8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="282" y1="208" x2="314" y2="226" stroke="#f3efe8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="302" y1="222" x2="334" y2="240" stroke="#f3efe8" stroke-width="5" stroke-linecap="round"/>
+</svg>

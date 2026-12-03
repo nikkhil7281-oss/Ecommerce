@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-mern-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack E-Commerce web application built with React.js, Node.js, Express.js, and MongoDB",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "test:server": "npm --prefix server test",
+    "start": "npm --prefix server start"
+  }
+}

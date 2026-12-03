@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Nomad Waxed Canvas Backpack">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eae7df"/>
+      <stop offset="100%" stop-color="#d9d2c3"/>
+    </linearGradient>
+    <linearGradient id="pack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e5c47"/>
+      <stop offset="100%" stop-color="#4e4030"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg9)"/>
+  <ellipse cx="300" cy="410" rx="120" ry="16" fill="#000" opacity="0.12"/>
+  <path d="M262 120 C262 92, 338 92, 338 120" fill="none" stroke="#3a2d20" stroke-width="14" stroke-linecap="round"/>
+  <rect x="190" y="122" width="220" height="278" rx="36" fill="url(#pack)"/>
+  <path d="M190 198 Q300 228 410 198 L410 158 C410 132, 388 122, 366 122 L234 122 C212 122, 190 132, 190 158 Z" fill="#5e4d3a"/>
+  <rect x="218" y="256" width="164" height="114" rx="14" fill="#544434" stroke="#3f3225" stroke-width="2"/>
+  <rect x="242" y="170" width="16" height="72" rx="4" fill="#8b5a34"/>
+  <rect x="342" y="170" width="16" height="72" rx="4" fill="#8b5a34"/>
+  <rect x="240" y="210" width="20" height="10" rx="2" fill="#d1b280"/>
+  <rect x="340" y="210" width="20" height="10" rx="2" fill="#d1b280"/>
+</svg>
